@@ -1,5 +1,10 @@
 # TicketAvailability
 
+App en Angular 22.0.0 que es un Microfront que muestra la disponibilidad de tickets de una pelicula y se comunica con el Host.
+
+Host:
+git@github.com:rbolanoherrera/MovieTicket.git
+
 This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 22.0.6.
 
 ## Development server
